@@ -1,1 +1,1 @@
-# This is a Repo of my AWS Projects 
+#Host a static website on AWS using Amazon S3 and Route 53"
