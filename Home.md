@@ -1,6 +1,6 @@
 #Host a static website on AWS using Amazon S3 and Route 53
 
-Overview:
+## Overview:
 Host static website on s3.
 we create a Route53 Hosted Zone which routes traffic from our domain to the S3.
 Connect the S3 Website to the Custom Domain Name using Route53
