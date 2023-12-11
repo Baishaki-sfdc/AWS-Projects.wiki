@@ -1,4 +1,3 @@
-#Host a static website on AWS using Amazon S3 and Route 53
 
 ## Overview:
 Host static website on s3.</br>
