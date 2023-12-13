@@ -3,14 +3,12 @@
 ***
 
 Scenario: website and an application server that both hosted on an Amazon Elastic Compute Cloud (Amazon EC2) instance. You have customer data that is stored on a backend database that you want to keep private. You want to use Amazon VPC to set up a VPC that meets the following requirements:
-web server, application server and database server must be in separate subnets.
+* web server, application server and database server must be in separate subnets.
 * The first address of your network must be 10.0.0.0. Each subnet must have 256 total IPv4 addresses.
 * Your customers must always be able to access your web server.
 * Your application server must accept traffic only from your web server.
 * Your DB server must accept traffic only from the application server.
-* Your application and database server must be able to acc
-***
-ess the internet to make patch updates.
+* Your application and database server must be able to access the internet to make patch updates.
 * Your architecture must be highly available and highly scalable.
 * Your design must adheres to the five pillars of a well-architected architecture.
 
