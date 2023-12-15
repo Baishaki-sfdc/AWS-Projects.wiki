@@ -28,6 +28,8 @@ To build a Serverless CRUD API using AWS Lambda, API Gateway, and DynamoDB, prov
 * Create an API in API Gateway to expose endpoints for your CRUD operations.
 * Configure the API Gateway to trigger the corresponding Lambda functions for each endpoint.
 
+
+
 ## Implement Lambda Integration with API Gateway:
 * Connect each endpoint in API Gateway to the corresponding Lambda function.
 * Define request and response mappings to transform data between API Gateway and Lambda.
@@ -44,3 +46,87 @@ To build a Serverless CRUD API using AWS Lambda, API Gateway, and DynamoDB, prov
 ##  Monitor and Optimize:
 * Set up CloudWatch Alarms and Logs to monitor the performance of your Lambda functions and API Gateway.
 * Continuously optimize your functions and configurations based on usage patterns.
+
+# LAMBDA CODE
+
+`const AWS = require("aws-sdk");
+const dynamo = new AWS.DynamoDB.DocumentClient();
+
+exports.handler = async (event, context) => {
+  let body;
+  let statusCode = 200;
+  const headers = {
+    "Content-Type": "application/json"
+  };
+
+  try {
+    
+    console.info("event data: " + JSON.stringify(event))
+    
+    switch (event.httpMethod + " " + event.resource) {
+      
+      
+      //Delete a single item by id
+      case "DELETE /items/{id}":
+        await dynamo
+          .delete({
+            TableName: "product-inventory",
+            Key: {
+              id: event.pathParameters.id
+            }
+          })
+          .promise();
+        body = `Deleted item ${event.pathParameters.id}`;
+        break;
+        
+      //Get a single item by id  
+      case "GET /items/{id}":
+        body = await dynamo
+          .get({
+            TableName: "product-inventory",
+            Key: {
+              id: event.pathParameters.id
+            }
+          })
+          .promise();
+        break;
+        
+      //Get all items in the table  
+      case "GET /items":
+        body = await dynamo.scan({ TableName: "product-inventory" }).promise();
+        break;
+        
+      //Put a single item in the table  
+      case "PUT /items":
+        let requestJSON = JSON.parse(event.body);
+        await dynamo
+          .put({
+            TableName: "product-inventory",
+            Item: {
+              id: requestJSON.id,
+              price: requestJSON.price,
+              name: requestJSON.name
+            }
+          })
+          .promise();
+        body = `Put item ${requestJSON.id}`;
+        break;
+        
+        
+      //If no route found output message with all even   
+      default:
+        throw new Error(`Unsupported route: "${event.httpMethod + " " + event.resource + " - EVENT: " + JSON.stringify(event)}"`);
+    }
+  } catch (err) {
+    statusCode = 400;
+    body = err.message;
+  } finally {
+    body = JSON.stringify(body);
+  }
+
+  return {
+    statusCode,
+    body,
+    headers
+  };
+};`
