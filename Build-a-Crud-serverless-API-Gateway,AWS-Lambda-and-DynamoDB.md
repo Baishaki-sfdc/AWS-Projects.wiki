@@ -13,6 +13,6 @@ Cost-Pay only for the execution times.
 Set Up AWS DynamoDB:
 * Create DynamoDB tables based on your defined data model.
 * Set up primary and secondary indexes for efficient querying.
-** Create Lambda Functions:**
+** Create Lambda Functions:
 * Create Lambda functions for each CRUD operation (Create, Read, Update, Delete).
 * Use appropriate programming languages (Node.js, Python, etc.) based on your preference.
