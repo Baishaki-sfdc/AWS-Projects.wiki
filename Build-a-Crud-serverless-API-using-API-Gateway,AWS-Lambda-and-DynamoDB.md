@@ -4,7 +4,7 @@ Setup a scalable and cost-effective solution to handle the data persistence laye
 End Goal:
 To build a Serverless CRUD API using AWS Lambda, API Gateway, and DynamoDB, providing a scalable and cost-efficient solution for handling data operations for your application.
 
-#Why serverless?
+# Why serverless?
 * Scalibility-easy to scale up or down on demand.The serverless architecture automatically scales with demand, ensuring your application can handle varying workloads.
 * Cost Efficiency-Pay only for the compute resources consumed during function execution, with no upfront costs or idle capacity.
 * High Availability: AWS Lambda and DynamoDB are designed for high availability, providing a reliable solution for your application.
@@ -12,7 +12,7 @@ To build a Serverless CRUD API using AWS Lambda, API Gateway, and DynamoDB, prov
 
 ***
 
-#  Steps:
+#  STEPS:
 ## Set Up AWS DynamoDB:
 * Create DynamoDB tables based on your defined data model.
 * Set up primary and secondary indexes for efficient querying.
