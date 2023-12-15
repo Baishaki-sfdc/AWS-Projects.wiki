@@ -1,3 +1,5 @@
+
+***
 Problem statement:You need a scalable and cost-effective solution to handle the data persistence layer for your application without worrying about server management, scalability, or maintenance.
 End Goal:
 To build a Serverless CRUD API using AWS Lambda, API Gateway, and DynamoDB, providing a scalable and cost-efficient solution for handling data operations for your application.
