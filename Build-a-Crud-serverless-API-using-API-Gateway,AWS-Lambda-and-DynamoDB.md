@@ -11,7 +11,8 @@ To build a Serverless CRUD API using AWS Lambda, API Gateway, and DynamoDB, prov
 
 
 ***
-
+## AWS Services used:
+API Gateway,Lambda,DynamoDb
 #  STEPS:
 ## Set Up AWS DynamoDB:
 * Create DynamoDB tables based on your defined data model.
