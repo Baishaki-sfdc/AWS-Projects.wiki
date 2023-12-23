@@ -1,7 +1,8 @@
 ## Launch an Amazon Linux 2 AMI Instance:
 select the Amazon Linux 2 AMI (HVM) - Kernel 5.10
 
-## Add User Data Script:The script includes commands to install the required packages, configure the web server (Apache), set up the database (MariaDB), and download the WordPress files.
+## Add User Data Script:
+The script includes commands to install the required packages, configure the web server (Apache), set up the database (MariaDB), and download the WordPress files.
 
 `#!/bin/bash
 
