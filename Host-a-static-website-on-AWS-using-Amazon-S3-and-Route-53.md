@@ -11,12 +11,12 @@ Add CloudFront in between Route53 and S3.<br>
 Use Cloud Front for caching content at Edge.
 
 ## Steps:
-Creating an S3 Bucket for Static Website Hosting
-Uploading Website Content to S3
-Configuring S3 Bucket Permissions for Website Access
-Enabling Static Website Hosting on S3
-Configuring CloudFront Distributions for Website Delivery
-Configuring Route53 for DNS Management
+Creating an S3 Bucket for Static Website Hosting.<br>
+Uploading Website Content to S3  <br>
+Configuring S3 Bucket Permissions for Website Access <br>
+Enabling Static Website Hosting on S3 <br>
+Configuring CloudFront Distributions for Website Delivery <br>
+Configuring Route53 for DNS Management 
 
 
 
