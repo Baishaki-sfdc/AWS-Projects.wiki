@@ -1,4 +1,4 @@
-# Project Goal:
+## Project Goal:
 Host a static website on AWS by deploying the website on Amazon S3, Serving the website contents with Amazon CloudFront to improve website speed, reliability, cost-effectiveness, security, and using Amazon Route53 to route traffic to the CloudFront distribution serving your website contents.
 
 ## AWS Services used:
